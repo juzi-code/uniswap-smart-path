@@ -15,3 +15,5 @@ notes/
 .mypy_cache
 .pytest_cache
 .tox
+
+venv

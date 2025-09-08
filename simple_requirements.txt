@@ -1,0 +1,5 @@
+# 简化的依赖文件，用于测试 get_swap_in_path 函数
+# 安装命令: pip install -r simple_requirements.txt
+
+web3>=6.0.0,<8.0.0
+uniswap-smart-path>=0.3.0
